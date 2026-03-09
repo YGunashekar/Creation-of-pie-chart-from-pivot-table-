@@ -16,3 +16,5 @@
 ![](https://github.com/YGunashekar/Creation-of-pie-chart-from-pivot-table-/blob/351638bdc093c42bc29bc9db4398c59a3462a9be/Screenshot%202026-03-09%20152434.png)
 ![](https://github.com/YGunashekar/Creation-of-pie-chart-from-pivot-table-/blob/89d03cf2ee0c4f657f60b7931e647da0a526bcdb/Screenshot%202026-03-09%20152349.png)
 
+## final output 
+![](https://github.com/YGunashekar/Creation-of-pie-chart-from-pivot-table-/blob/89d03cf2ee0c4f657f60b7931e647da0a526bcdb/Screenshot%202026-03-09%20152349.png)
