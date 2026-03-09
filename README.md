@@ -7,8 +7,8 @@
 ## example youtube video explaining creation of pivot table from two tables
 [![Watch the video](https://img.youtube.com/vi/a95qu0B96ho/0.jpg)](https://www.youtube.com/watch?v=a95qu0B96ho)
 
-## this youtube video explains creation of pivot chart from pivot table
-[![Watch the video](https://img.youtube.com/vi/mc7xO8F8Pj8/0.jpg)](https://www.youtube.com/watch?v=mc7xO8F8Pj8)
+## this youtube video explains creation of pie chart from pivot table
+[![Watch the video](https://img.youtube.com/vi/QwrruvEXWWw/0.jpg)](https://www.youtube.com/watch?v=QwrruvEXWWw)
 
 ## after creation of these pivot tables these are the images you will see on the way of creating pivot tables
 ![](https://github.com/YGunashekar/creating-a-pivot-chart-using-two-datasets-in-excel/blob/030f32af231f77be17be34b336efc3621036afd9/Screenshot%202026-03-09%20140519.png)
