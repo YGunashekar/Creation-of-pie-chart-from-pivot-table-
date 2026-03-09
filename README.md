@@ -14,5 +14,5 @@
 ![](https://github.com/YGunashekar/creating-a-pivot-chart-using-two-datasets-in-excel/blob/030f32af231f77be17be34b336efc3621036afd9/Screenshot%202026-03-09%20140519.png)
 ![](https://github.com/YGunashekar/creating-a-pivot-chart-using-two-datasets-in-excel/blob/58ed2d2dc0e0a40bb66cbf731a25a785035e3d0d/Screenshot%202026-03-09%20140559.png)
 ![](https://github.com/YGunashekar/Creation-of-pie-chart-from-pivot-table-/blob/351638bdc093c42bc29bc9db4398c59a3462a9be/Screenshot%202026-03-09%20152434.png)
-
+![](https://github.com/YGunashekar/Creation-of-pie-chart-from-pivot-table-/blob/89d03cf2ee0c4f657f60b7931e647da0a526bcdb/Screenshot%202026-03-09%20152349.png)
 
